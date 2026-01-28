@@ -1,0 +1,4 @@
+let soLuongSach = prompt(" số lượng sách trong thư viện:");
+soLuongSach = Number(soLuongSach);
+console.log("Thư viện hiện có " + soLuongSach + " cuốn sách.");
+document.write("Thư viện hiện có " + soLuongSach + " cuốn sách.");
